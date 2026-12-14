@@ -27,7 +27,7 @@ body {
 /* Styles the website tagline */
 .logo p {
     color: #e5f5dc;
-    font-size: 12px;
+    font-size: 16px;
 }
 
 /* NAVIGATION STYLING */
@@ -43,7 +43,7 @@ nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 18px;
 }
 
 /* HERO SECTION */
@@ -107,7 +107,7 @@ nav a {
 /* IMPORTANCE SECTION STYLING */
 /* Creates a soft background for the importance section */
 .importance {
-    background-color: #eef5df;
+    background-color: #e1f77e;
     margin: 30px 4%;
     padding: 40px;
     border-radius: 15px;
@@ -244,6 +244,142 @@ footer p {
 @media (max-width: 768px) {
     .category-list {
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.information {
+    margin: 40px 4%;
+    padding: 35px;
+    border-radius: 15px;
+    background-color: #aaec74;
+    text-align: center;
+}
+
+.information h2 {
+    color: #355e2e;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+/* INTRODUCTION PARAGRAPH */
+.information p {
+    color: #354435;
+    font-size: 16px;
+    line-height: 1.7;
+}
+/* WHAT IS WASTE SEGREGATION BOX */
+.what-is {
+    background-color: #FFF2C2;
+    margin: 30px 4%;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.what-is h3 {
+    color: #355E2E;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.what-is p {
+    color: #354435;
+    font-size: 16px;
+    line-height: 1.7;
+}
+/* WASTE CATEGORIES SECTION */
+.waste-categories {
+    margin: 40px 4%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* INDIVIDUAL WASTE CATEGORY CARDS */
+.waste-categories .category-card {
+    background-color: lightgreen;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* CATEGORY HEADINGS */
+.waste-categories .category-card h3 {
+    color: #355E2E;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* CATEGORY IMAGES */
+.waste-categories .category-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* CATEGORY DESCRIPTIONS */
+.waste-categories .category-card p {
+    color: #354435;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* CATEGORY EXAMPLE LISTS */
+.waste-categories .category-card ul {
+    text-align: left;
+    padding-left: 25px;
+    line-height: 1.8;
+}
+/* BENEFITS OF WASTE SEGREGATION SECTION */
+.benefits {
+    background-color: #aaec74;;
+    margin: 40px 4%;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+/* BENEFITS SECTION HEADING */
+.benefits h2 {
+    color: #355E2E;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* BENEFITS LIST LAYOUT */
+.benefits ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+/* INDIVIDUAL BENEFIT BOXES */
+.benefits li {
+    background-color: rgb(225, 238, 155);
+    padding: 18px;
+    border-radius: 10px;
+    color: #354435;
+    line-height: 1.6;
+}
+
+/* BENEFIT TITLES */
+.benefits li strong {
+    color: #355E2E;
+}
+
+/* MOBILE BENEFITS LAYOUT */
+@media (max-width: 768px) {
+    .benefits ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 768px) {
+    .waste-categories {
+        grid-template-columns: 1fr;
     }
 }
 
