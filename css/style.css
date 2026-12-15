@@ -1,626 +1,241 @@
 
-/* HEADER STYLE */
-/* Sets the background color, spacing, and layout of the header */
-/* Styles the website header */
-.site-header {
-    background-color: #355e2e;
-    padding: 15px 4%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-/* Styles the entire website */
+/* =====================================================
+   WASTEWISE WEBSITE STYLESHEET
+   Styles for the Home, Information, and Guide pages.
+   ===================================================== */
+
+
+/* =====================================================
+   1. GENERAL WEBSITE STYLES
+   ===================================================== */
+
+/* Styles the entire website. */
 body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    background-color: #F5F2E8;
-    color: #26352b;
+    font-family: Arial, sans-serif; /* Sets the default font. */
+    line-height: 1.6; /* Adds space between lines of text. */
+    background-color: #F5F2E8; /* Sets the page background color. */
+    color: #26352b; /* Sets the default text color. */
 }
 
-/* Styles the WasteWise website name */
+
+/* =====================================================
+   2. HEADER AND NAVIGATION
+   ===================================================== */
+
+/* Styles the website header. */
+.site-header {
+    background-color: #355e2e; /* Gives the header a dark green background. */
+    padding: 15px 4%; /* Adds space inside the header. */
+    display: flex; /* Places the logo and navigation in a row. */
+    justify-content: space-between; /* Places the logo and navigation on opposite sides. */
+    align-items: center; /* Vertically aligns the header contents. */
+}
+
+/* Styles the WasteWise website name. */
 .logo h1 {
-    color: white;
-    font-size: 28px;
-    font-weight: bold;
+    color: white; /* Makes the website name white. */
+    font-size: 28px; /* Sets the website name size. */
+    font-weight: bold; /* Makes the website name bold. */
 }
 
-/* Styles the website tagline */
+/* Styles the website tagline. */
 .logo p {
-    color: #e5f5dc;
-    font-size: 16px;
+    color: #e5f5dc; /* Gives the tagline a pale green color. */
+    font-size: 16px; /* Sets the tagline text size. */
 }
 
-/* NAVIGATION STYLING */
-/* Places navigation links in a horizontal row */
+/* Arranges the navigation links horizontally. */
 nav ul {
-    display: flex;
-    gap: 40px;
-    list-style: none;
+    display: flex; /* Places the navigation items in a row. */
+    gap: 40px; /* Adds space between navigation items. */
+    list-style: none; /* Removes the default bullet points. */
 }
 
-/* Styles the navigation links */
+/* Styles the navigation links. */
 nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 18px;
+    color: white; /* Makes the links white. */
+    text-decoration: none; /* Removes the link underline. */
+    font-weight: bold; /* Makes the links bold. */
+    font-size: 18px; /* Sets the link text size. */
 }
 
-/* HERO SECTION */
-/* Creates the light green welcome area */
-/* WELCOME SECTION STYLING */
+
+/* =====================================================
+   3. HOME PAGE - HERO SECTION
+   ===================================================== */
+
+/* Creates the welcome section with text and image side by side. */
 .hero {
-    background-color: #fff2c2;
-    margin: 30px 4%;
-    padding: 50px;
-    border-radius: 20px;
-
-    /* Places text and image side by side */
-    display: flex;
-    align-items: center;
-    gap: 40px;
+    background-color: #fff2c2; /* Gives the section a pale yellow background. */
+    margin: 30px 4%; /* Adds space outside the section. */
+    padding: 50px; /* Adds space inside the section. */
+    border-radius: 20px; /* Rounds the section corners. */
+    display: flex; /* Places the text and image in a row. */
+    align-items: center; /* Vertically aligns the contents. */
+    gap: 40px; /* Adds space between the text and image. */
 }
 
-/* Styles the welcome text area */
+/* Styles the welcome text container. */
 .hero-text {
-    flex: 1;
-    text-align: left;
+    flex: 1; /* Allows the text container to occupy available space. */
+    text-align: left; /* Aligns the text to the left. */
 }
 
-/* Styles the welcome heading */
+/* Styles the welcome heading. */
 .hero-text h2 {
-    color: #355e2e;
-    font-size: 38px;
-    margin-bottom: 15px;
+    color: #355e2e; /* Makes the heading dark green. */
+    font-size: 38px; /* Sets the heading size. */
+    margin-bottom: 15px; /* Adds space below the heading. */
 }
 
-/* Styles the welcome paragraph */
+/* Styles the welcome paragraph. */
 .hero-text p {
-    color: #354435;
-    font-size: 18px;
-    margin-bottom: 25px;
+    color: #354435; /* Sets the paragraph text color. */
+    font-size: 18px; /* Sets the paragraph text size. */
+    margin-bottom: 25px; /* Adds space below the paragraph. */
 }
 
-/* Styles the welcome button */
+/* Styles the welcome link as a button. */
 .hero-text a {
-    display: inline-block;
-    background-color: #355e2e;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
+    display: inline-block; /* Allows the link to have padding. */
+    background-color: #355e2e; /* Gives the button a dark green background. */
+    color: white; /* Makes the button text white. */
+    padding: 12px 25px; /* Adds space inside the button. */
+    border-radius: 8px; /* Rounds the button corners. */
+    text-decoration: none; /* Removes the link underline. */
+    font-weight: bold; /* Makes the button text bold. */
 }
 
-/* Gives the image its own space */
+/* Styles the welcome image container. */
 .hero-image {
-    flex: 1;
+    flex: 1; /* Allows the image container to occupy available space. */
 }
 
-/* Makes the image fit its container */
+/* Controls the appearance of the welcome image. */
 .hero-image img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-/* IMPORTANCE SECTION STYLING */
-/* Creates a soft background for the importance section */
-.importance {
-    background-color: #e1f77e;
-    margin: 30px 4%;
-    padding: 40px;
-    border-radius: 15px;
-    
-}
-
-/* Styles the importance section heading */
-.importance h2 {
-    color: #355e2e;
-    font-size: 28px;
-    margin-bottom: 15px;
-}
-
-/* Styles the importance section paragraph */
-.importance p {
-    color: #354435;
-    font-size: 16px;
-    max-width: 750px;
-    margin: 0 auto;
-}
-/* Arranges the image and text side by side */
-.importance {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-/* Gives the image half of the section width */
-.importance-image {
-    flex: 1;
+    width: 100%; /* Makes the image fill its container. */
+    height: 300px; /* Sets the image height. */
+    object-fit: cover; /* Crops the image without stretching it. */
+    border-radius: 12px; /* Rounds the image corners. */
 }
 
 
-/* Gives the text the other half of the section */
-.importance-text {
-    flex: 1;
-    text-align: left;
-}
-/* Controls the image size */
-/* Adjust importance image on mobile */
-.importance-image img{
-    width: 100%;
-    max-width: 180px;
-    height: auto;
-    margin: 0 auto;
-}
-/* FOOTER STYLING */
-/* Gives the footer a dark green background */
-footer {
-    background-color: #355e2e;
-    padding: 10px;
-    text-align: center;
-    margin-top: 40px;
-}
-/* WASTE CATEGORIES SECTION */
-/* Styles the entire waste categories area */
+/* =====================================================
+   4. HOME PAGE - WASTE CATEGORIES
+   ===================================================== */
+
+/* Styles the entire waste categories section. */
 .categories {
-    margin: 15px 4% 40px;
-    padding: 15px 20px 40px;
-    text-align: center;
+    margin: 15px 4% 40px; /* Adds space outside the section. */
+    padding: 15px 20px 40px; /* Adds space inside the section. */
+    text-align: center; /* Centers the section content. */
 }
 
-/* Styles the section heading */
+/* Styles the waste categories heading. */
 .categories h2 {
-    color: #355e2e;
-    font-size: 30px;
-    margin-bottom: 30px;
-    text-align: center;
+    color: #355e2e; /* Makes the heading dark green. */
+    font-size: 30px; /* Sets the heading size. */
+    margin-bottom: 30px; /* Adds space below the heading. */
+    text-align: center; /* Centers the heading. */
 }
 
-/* Arranges the four waste cards horizontally */
+/* Arranges the four category cards horizontally. */
 .category-list {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 25px;
+    display: grid; /* Uses CSS Grid for the card layout. */
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* Creates four equal columns. */
+    gap: 25px; /* Adds space between the cards. */
 }
 
-/* Styles each individual category card */
+/* Styles each individual category card. */
 .category-card {
-    background-color: #e5efd9;
-    padding: 20px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    background-color: #e5efd9; /* Gives the card a pale green background. */
+    padding: 20px; /* Adds space inside the card. */
+    border-radius: 12px; /* Rounds the card corners. */
+    text-align: center; /* Centers the card content. */
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08); /* Adds a subtle shadow. */
 }
 
-/* Styles the category names */
+/* Styles the category card headings. */
 .category-card h3 {
-    color: #355e2e;
-    font-size: 20px;
-    margin-bottom: 15px;
+    color: #355e2e; /* Makes the category name dark green. */
+    font-size: 20px; /* Sets the category name size. */
+    margin-bottom: 15px; /* Adds space below the heading. */
 }
 
-/* Controls the category images */
+/* Controls the category card images. */
 .category-card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 15px;
+    width: 100%; /* Makes the image fill the card width. */
+    height: 160px; /* Sets a consistent image height. */
+    object-fit: cover; /* Crops the image without stretching it. */
+    border-radius: 8px; /* Rounds the image corners. */
+    margin-bottom: 15px; /* Adds space below the image. */
 }
 
-/* Styles the category descriptions */
+/* Styles the category card descriptions. */
 .category-card p {
-    color: #354435;
-    font-size: 15px;
-    line-height: 1.6;
+    color: #354435; /* Sets the paragraph color. */
+    font-size: 15px; /* Sets the paragraph text size. */
+    line-height: 1.6; /* Improves paragraph readability. */
 }
 
-/* Styles and centers the Explore button */
+/* Styles and centers the Explore button. */
 .categories > a {
-    display: inline-block;
-    margin: 25px auto 0;
-    background-color: #355e2e;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-}
-/* FOOTER STYLING */
-/* Gives the footer a dark green background */
-footer {
-    background-color: #355e2e;
-    padding: 10px;
-    text-align: center;
-    margin-top: px;
-}
-
-/* Styles the footer text */
-footer p {
-    color: white;
-    font-size: 14px;
+    display: inline-block; /* Allows the link to have button dimensions. */
+    margin: 25px auto 0; /* Adds space above the button. */
+    background-color: #355e2e; /* Gives the button a dark green background. */
+    color: white; /* Makes the button text white. */
+    padding: 12px 20px; /* Adds space inside the button. */
+    border-radius: 8px; /* Rounds the button corners. */
+    text-decoration: none; /* Removes the link underline. */
+    font-weight: bold; /* Makes the button text bold. */
 }
 
 
+/* =====================================================
+   5. HOME PAGE - IMPORTANCE SECTION
+   ===================================================== */
 
-
-
-
-/* Adjusts the cards for tablet screens */
-@media (max-width: 768px) {
-    .category-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
+/* Arranges the importance image and text side by side. */
+.importance {
+    background-color: #e1f77e; /* Gives the section a light green background. */
+    margin: 30px 4%; /* Adds space outside the section. */
+    padding: 40px; /* Adds space inside the section. */
+    border-radius: 15px; /* Rounds the section corners. */
+    display: flex; /* Places the image and text in a row. */
+    align-items: center; /* Vertically aligns the contents. */
+    gap: 40px; /* Adds space between the image and text. */
 }
 
-.information {
-    margin: 40px 4%;
-    padding: 35px;
-    border-radius: 15px;
-    background-color: #aaec74;
-    text-align: center;
+/* Gives the image half of the available section space. */
+.importance-image {
+    flex: 1; /* Allows the image container to grow. */
 }
 
-.information h2 {
-    color: #355e2e;
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-/* INTRODUCTION PARAGRAPH */
-.information p {
-    color: #354435;
-    font-size: 16px;
-    line-height: 1.7;
-}
-/* WHAT IS WASTE SEGREGATION BOX */
-.what-is {
-    background-color: #FFF2C2;
-    margin: 30px 4%;
-    padding: 30px;
-    border-radius: 15px;
-    text-align: center;
+/* Controls the importance section image. */
+.importance-image img {
+    width: 100%; /* Makes the image fill its container. */
+    max-width: 180px; /* Limits the image width to 180 pixels. */
+    height: auto; /* Keeps the original image proportions. */
+    margin: 0 auto; /* Centers the image when space allows. */
 }
 
-.what-is h3 {
-    color: #355E2E;
-    font-size: 24px;
-    margin-bottom: 15px;
+/* Styles the importance section text container. */
+.importance-text {
+    flex: 1; /* Allows the text container to grow. */
+    text-align: left; /* Aligns the text to the left. */
 }
 
-.what-is p {
-    color: #354435;
-    font-size: 16px;
-    line-height: 1.7;
-}
-/* WASTE CATEGORIES SECTION */
-.waste-categories {
-    margin: 40px 4%;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+/* Styles the importance section heading. */
+.importance h2 {
+    color: #355e2e; /* Makes the heading dark green. */
+    font-size: 28px; /* Sets the heading size. */
+    margin-bottom: 15px; /* Adds space below the heading. */
 }
 
-/* INDIVIDUAL WASTE CATEGORY CARDS */
-.waste-categories .category-card {
-    background-color: lightgreen;
-    padding: 25px;
-    border-radius: 15px;
-    text-align: center;
-}
-
-/* CATEGORY HEADINGS */
-.waste-categories .category-card h3 {
-    color: #355E2E;
-    font-size: 22px;
-    margin-bottom: 15px;
-}
-
-/* CATEGORY IMAGES */
-/* Makes all images inside the Information page cards square */
-.waste-categories .category-card img {
-    width: 70%;
-    aspect-ratio: 1 / 1;
-    height: auto;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-/* CATEGORY DESCRIPTIONS */
-.waste-categories .category-card p {
-    color: #354435;
-    line-height: 1.6;
-    text-align: left;
-}
-
-/* CATEGORY EXAMPLE LISTS */
-.waste-categories .category-card ul {
-    text-align: left;
-    padding-left: 25px;
-    line-height: 1.8;
-}
-/* BENEFITS OF WASTE SEGREGATION SECTION */
-.benefits {
-    background-color: #aaec74;;
-    margin: 40px 4%;
-    padding: 35px;
-    border-radius: 15px;
-}
-
-/* BENEFITS SECTION HEADING */
-.benefits h2 {
-    color: #355E2E;
-    font-size: 28px;
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-/* BENEFITS LIST LAYOUT */
-.benefits ul {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    list-style: none;
-    padding: 0;
-}
-
-/* INDIVIDUAL BENEFIT BOXES */
-.benefits li {
-    background-color: rgb(225, 238, 155);
-    padding: 18px;
-    border-radius: 10px;
-    color: #354435;
-    line-height: 1.6;
-}
-
-/* BENEFIT TITLES */
-.benefits li strong {
-    color: #355E2E;
-}
-
-
-
-
-
-/* GUIDE PAGE */
-/* WASTE CATEGORY CARDS */
-.waste-cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
-
-.waste-card {
-    background-color: #fff2c2;
-    padding: 20px;
-    border-radius: 12px;
-    text-align: center;
-}
-
-.waste-card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 15px;
-}
-
-.waste-card h3 {
-    color: #355e2e;
-    margin-bottom: 10px;
-}
-
-.waste-card p {
-    line-height: 1.6;
-}
-
-/* MOBILE LAYOUT */
-@media (max-width: 768px) {
-    .waste-cards {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Segregation Reminders */
-.guide-reminders {
-    margin-top: 25px;
-    padding: 25px;
-    background-color: #aaec74;
-    border-radius: 12px;
-    text-align: left;
-}
-
-.guide-reminders h3 {
-    color: #355e2e;
-    margin-bottom: 15px;
-}
-
-.guide-reminders li {
-    margin-bottom: 10px;
-}
-
-/* GUIDE PAGE */
-.guide {
-    padding: 40px 8%;
-    background-color: #F5F2E8;
-    text-align: center;
-}
-
-.guide h2 {
-    color: #355e2e;
-    margin-bottom: 15px;
-}
-
-.guide > p {
-    margin-bottom: 30px;
-}
-
-/* Waste Category Information */
-.guide-content {
-    background-color: #fff2c2;
-    padding: 25px;
-    border-radius: 12px;
-    text-align: left;
-}
-
-.guide-content h3 {
-    color: #355e2e;
-    margin-bottom: 8px;
-}
-
-.guide-content p {
-    margin-bottom: 20px;
-}
-
-/* Segregation Reminders */
-.guide-reminders {
-    margin-top: 25px;
-    padding: 30px;
-    background-color: #aaec74;
-    border-radius: 12px;
-    text-align: left;
-}
-
-.guide-reminders h3 {
-    color: #355e2e;
-    font-size: 26px;
-    margin-bottom: 20px;
-}
-
-.guide-reminders li {
-    font-size: 18px;
-    line-height: 1.8;
-    margin-bottom: 12px;
-}
-/* Reminder Image and Tips Layout */
-.guide-reminders img {
-    width: 40%;
-    max-width: 350px;
-    height: auto;
-    object-fit: cover;
-    border-radius: 12px;
-    float: right;
-    margin-left: 25px;
-    margin-bottom: 15px;
-}
-/* Keeps all waste category images the same size */
-.guide-content img {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-/* Educational Video */
-.guide-video {
-    margin-top: 30px;
-    text-align: center;
-}
-
-.guide-video h2 {
-    color: #355e2e;
-    margin-bottom: 15px;
-}
-
-.guide-video iframe {
-    width: 100%;
-    max-width: 700px;
-    aspect-ratio: 16 / 9;
-    border: none;
-    border-radius: 12px;
-}
-/* GUIDE PAGE RESPONSIVENESS */
-@media (max-width: 768px) {
-    .guide {
-        padding: 30px 5%;
-    }
-
-    .guide-content,
-    .guide-reminders {
-        padding: 20px;
-    }
-
-    .guide-video iframe {
-        width: 100%;
-    }
-}
-
-/* MOBILE BENEFITS LAYOUT */
-@media (max-width: 768px) {
-    .benefits ul {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* MOBILE LAYOUT */
-@media (max-width: 768px) {
-    .waste-categories {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Adjusts the cards for mobile screens */
-@media (max-width: 480px) {
-    .category-list {
-        grid-template-columns: 1fr;
-    }
-}
-/* Adjusts the welcome section on smaller screens */
-@media (max-width: 768px) {
-    .hero {
-        flex-direction: column;
-        padding: 30px;
-    }
-
-    .hero-image img {
-        height: auto;
-    }
-}
-/* MOBILE HEADER */
-@media (max-width: 768px) {
-    .site-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    .site-header nav ul {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-}
-/* IMPORTANCE SECTION - MOBILE LAYOUT */
-@media (max-width: 768px) {
-    .importance {
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        padding: 25px;
-    }
-
-    .importance-image {
-        width: 100%;
-    }
-
-    .importance-image img {
-        width: 100%;
-        max-width: 100%;
-    }
-
-    .importance-text {
-        width: 100%;
-        text-align: left;
-    }
-}
-/* FIX REMINDER IMAGE ON SMALL SCREENS */
-@media (max-width: 768px) {
-    .guide-reminders img {
-        float: none;
-        display: block;
-        width: 100%;
-        max-width: 280px;
-        height: auto;
-        margin: 0 auto 20px;
-    }
+/* Styles the importance section paragraph. */
+.importance p {
+    color: #354435; /* Sets the paragraph text color. */
+    font-size: 16px; /* Sets the paragraph text size. */
+    max-width: 750px; /* Limits the paragraph width. */
+    margin: 0 auto; /* Centers the paragraph within its container. */
 }
