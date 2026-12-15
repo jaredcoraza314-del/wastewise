@@ -376,36 +376,42 @@ footer p {
 
 
 /* GUIDE PAGE */
-.guide {
-    padding: 40px 8%;
-    background-color: #F5F2E8;
+/* WASTE CATEGORY CARDS */
+.waste-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.waste-card {
+    background-color: #fff2c2;
+    padding: 20px;
+    border-radius: 12px;
     text-align: center;
 }
 
-.guide h2 {
-    color: #355e2e;
+.waste-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
     margin-bottom: 15px;
 }
 
-.guide > p {
-    margin-bottom: 30px;
-}
-
-/* Waste Category Information */
-.guide-content {
-    background-color: #fff2c2;
-    padding: 25px;
-    border-radius: 12px;
-    text-align: left;
-}
-
-.guide-content h3 {
+.waste-card h3 {
     color: #355e2e;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
-.guide-content p {
-    margin-bottom: 20px;
+.waste-card p {
+    line-height: 1.6;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 768px) {
+    .waste-cards {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* Segregation Reminders */
@@ -489,6 +495,13 @@ footer p {
     float: right;
     margin-left: 25px;
     margin-bottom: 15px;
+}
+/* Keeps all waste category images the same size */
+.guide-content img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 /* Educational Video */
