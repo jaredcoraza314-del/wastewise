@@ -462,7 +462,7 @@ footer p {
 /* Segregation Reminders */
 .guide-reminders {
     margin-top: 25px;
-    padding: 25px;
+    padding: 30px;
     background-color: #aaec74;
     border-radius: 12px;
     text-align: left;
@@ -470,11 +470,25 @@ footer p {
 
 .guide-reminders h3 {
     color: #355e2e;
-    margin-bottom: 15px;
+    font-size: 26px;
+    margin-bottom: 20px;
 }
 
 .guide-reminders li {
-    margin-bottom: 10px;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+/* Reminder Image and Tips Layout */
+.guide-reminders img {
+    width: 40%;
+    max-width: 350px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    float: right;
+    margin-left: 25px;
+    margin-bottom: 15px;
 }
 
 /* Educational Video */
