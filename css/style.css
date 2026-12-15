@@ -147,14 +147,22 @@ nav a {
     text-align: left;
 }
 /* Controls the image size */
-.importance-image img {
+/* Adjust importance image on mobile */
+.importance-image img{
     width: 100%;
-    max-width: 450px;
+    max-width: 180px;
     height: auto;
-    border-radius: 12px;
+    margin: 0 auto;
 }
-
-/* FOOTER S/* WASTE CATEGORIES SECTION */
+/* FOOTER STYLING */
+/* Gives the footer a dark green background */
+footer {
+    background-color: #355e2e;
+    padding: 10px;
+    text-align: center;
+    margin-top: 40px;
+}
+/* WASTE CATEGORIES SECTION */
 /* Styles the entire waste categories area */
 .categories {
     margin: 15px 4% 40px;
@@ -567,5 +575,52 @@ footer p {
 
     .hero-image img {
         height: auto;
+    }
+}
+/* MOBILE HEADER */
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .site-header nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+/* IMPORTANCE SECTION - MOBILE LAYOUT */
+@media (max-width: 768px) {
+    .importance {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .importance-image {
+        width: 100%;
+    }
+
+    .importance-image img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .importance-text {
+        width: 100%;
+        text-align: left;
+    }
+}
+/* FIX REMINDER IMAGE ON SMALL SCREENS */
+@media (max-width: 768px) {
+    .guide-reminders img {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 0 auto 20px;
     }
 }
