@@ -460,13 +460,16 @@ nav a {
 }
 
 /* Styles the embedded YouTube video */
+/* Makes the video larger and responsive */
 .guide-video iframe {
-    width: 100%; /* Makes the video fill its available width */
-    max-width: 700px; /* Limits the video width */
-    aspect-ratio: 16 / 9; /* Maintains the widescreen video shape */
-    height: auto; /* Allows the height to follow the aspect ratio */
-    border: none; /* Removes the default iframe border */
-    border-radius: 12px; /* Rounds the video corners */
+    width: 100%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    border-radius: 12px;
+    display: block;
+    margin: auto;
 }
 
 /* ========================================
