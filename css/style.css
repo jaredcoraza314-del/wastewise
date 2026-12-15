@@ -371,6 +371,146 @@ footer p {
     color: #355E2E;
 }
 
+
+
+
+
+/* GUIDE PAGE */
+.guide {
+    padding: 40px 8%;
+    background-color: #F5F2E8;
+    text-align: center;
+}
+
+.guide h2 {
+    color: #355e2e;
+    margin-bottom: 15px;
+}
+
+.guide > p {
+    margin-bottom: 30px;
+}
+
+/* Waste Category Information */
+.guide-content {
+    background-color: #fff2c2;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.guide-content h3 {
+    color: #355e2e;
+    margin-bottom: 8px;
+}
+
+.guide-content p {
+    margin-bottom: 20px;
+}
+
+/* Segregation Reminders */
+.guide-reminders {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #aaec74;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.guide-reminders h3 {
+    color: #355e2e;
+    margin-bottom: 15px;
+}
+
+.guide-reminders li {
+    margin-bottom: 10px;
+}
+
+/* GUIDE PAGE */
+.guide {
+    padding: 40px 8%;
+    background-color: #F5F2E8;
+    text-align: center;
+}
+
+.guide h2 {
+    color: #355e2e;
+    margin-bottom: 15px;
+}
+
+.guide > p {
+    margin-bottom: 30px;
+}
+
+/* Waste Category Information */
+.guide-content {
+    background-color: #fff2c2;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.guide-content h3 {
+    color: #355e2e;
+    margin-bottom: 8px;
+}
+
+.guide-content p {
+    margin-bottom: 20px;
+}
+
+/* Segregation Reminders */
+.guide-reminders {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #aaec74;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.guide-reminders h3 {
+    color: #355e2e;
+    margin-bottom: 15px;
+}
+
+.guide-reminders li {
+    margin-bottom: 10px;
+}
+
+/* Educational Video */
+.guide-video {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.guide-video h2 {
+    color: #355e2e;
+    margin-bottom: 15px;
+}
+
+.guide-video iframe {
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+/* GUIDE PAGE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .guide {
+        padding: 30px 5%;
+    }
+
+    .guide-content,
+    .guide-reminders {
+        padding: 20px;
+    }
+
+    .guide-video iframe {
+        width: 100%;
+    }
+}
+
 /* MOBILE BENEFITS LAYOUT */
 @media (max-width: 768px) {
     .benefits ul {
