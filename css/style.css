@@ -317,3 +317,319 @@ nav a {
     font-size: 16px; /* Sets the list text size */
     line-height: 1.6; /* Improves readability */
 }
+
+/* ========================================
+   GUIDE PAGE
+   ======================================== */
+
+/* Styles the main guide content area */
+.guide-content {
+    padding: 40px 8%; /* Adds space around the guide content */
+    background-color: #f5f3e8; /* Sets a soft beige background */
+}
+
+/* Styles the guide introduction */
+.guide {
+    text-align: center; /* Centers the guide heading and paragraph */
+    margin-bottom: 35px; /* Adds space below the introduction */
+}
+
+/* Styles the guide heading */
+.guide h2 {
+    color: #355e2e; /* Sets the heading color to dark green */
+    font-size: 32px; /* Sets the heading size */
+    margin-bottom: 15px; /* Adds space below the heading */
+}
+
+/* Styles the guide introduction paragraph */
+.guide p {
+    font-size: 18px; /* Sets the paragraph text size */
+}
+
+/* ========================================
+   GUIDE PAGE - WASTE CARDS
+   ======================================== */
+
+/* Arranges the four waste cards */
+.waste-cards {
+    display: grid; /* Uses a grid layout */
+    grid-template-columns: repeat(2, 1fr); /* Creates two equal columns */
+    gap: 25px; /* Adds space between cards */
+}
+
+/* Styles each individual waste card */
+.waste-card {
+    background-color: #ffffff; /* Sets a white card background */
+    padding: 20px; /* Adds space inside each card */
+    border-radius: 12px; /* Rounds the card corners */
+    text-align: center; /* Centers the card content */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
+
+/* Styles the waste card images */
+.waste-card img {
+    width: 100%; /* Makes the image fill the card width */
+    height: 220px; /* Gives all card images the same height */
+    object-fit: contain; /* Keeps the whole image visible */
+    display: block; /* Removes unwanted inline spacing */
+    margin-bottom: 15px; /* Adds space below the image */
+}
+
+/* Styles the waste card headings */
+.waste-card h3 {
+    color: #355e2e; /* Sets the heading color to green */
+    font-size: 20px; /* Sets the heading size */
+    margin-bottom: 10px; /* Adds space below the heading */
+}
+
+/* Styles the waste card descriptions */
+.waste-card p {
+    font-size: 16px; /* Sets the paragraph text size */
+    line-height: 1.6; /* Improves readability */
+}
+
+/* ========================================
+   GUIDE PAGE - REMINDERS AND TIPS
+   ======================================== */
+
+/* Styles the reminders section */
+.guide-reminders {
+    padding: 50px 8%; /* Adds space inside the section */
+    background-color: #ffffff; /* Sets a white background */
+}
+
+/* Styles the reminders heading */
+.guide-reminders h3 {
+    color: #355e2e; /* Sets the heading color to green */
+    font-size: 28px; /* Sets the heading size */
+    text-align: center; /* Centers the heading */
+    margin-bottom: 25px; /* Adds space below the heading */
+}
+
+/* Styles the reminders image */
+.guide-reminders img {
+    width: 100%; /* Makes the image responsive */
+    max-width: 350px; /* Limits the image width */
+    height: auto; /* Maintains the image proportions */
+    float: right; /* Positions the image on the right */
+    margin: 0 0 20px 30px; /* Adds spacing around the image */
+    border-radius: 12px; /* Rounds the image corners */
+}
+
+/* Styles the reminders list */
+.guide-reminders ul {
+    padding-left: 25px; /* Adds space for list markers */
+}
+
+/* Styles each reminder item */
+.guide-reminders li {
+    margin-bottom: 12px; /* Adds space between tips */
+    font-size: 16px; /* Sets the text size */
+    line-height: 1.6; /* Improves readability */
+}
+
+/* Clears the image float after the reminders section */
+.guide-reminders::after {
+    content: ""; /* Creates an invisible clearing element */
+    display: block; /* Makes the clearing element a block */
+    clear: both; /* Prevents following content from wrapping around the image */
+}
+
+/* ========================================
+   GUIDE PAGE - EDUCATIONAL VIDEO
+   ======================================== */
+
+/* Styles the video section */
+.guide-video {
+    padding: 50px 8%; /* Adds space inside the section */
+    background-color: #f5f3e8; /* Sets a soft beige background */
+    text-align: center; /* Centers the video and text */
+}
+
+/* Styles the video heading */
+.guide-video h2 {
+    color: #355e2e; /* Sets the heading color to green */
+    font-size: 30px; /* Sets the heading size */
+    margin-bottom: 15px; /* Adds space below the heading */
+}
+
+/* Styles the video description */
+.guide-video p {
+    font-size: 17px; /* Sets the paragraph text size */
+    margin-bottom: 25px; /* Adds space below the description */
+}
+
+/* Styles the embedded YouTube video */
+.guide-video iframe {
+    width: 100%; /* Makes the video fill its available width */
+    max-width: 700px; /* Limits the video width */
+    aspect-ratio: 16 / 9; /* Maintains the widescreen video shape */
+    height: auto; /* Allows the height to follow the aspect ratio */
+    border: none; /* Removes the default iframe border */
+    border-radius: 12px; /* Rounds the video corners */
+}
+
+/* ========================================
+   WEBSITE FOOTER
+   ======================================== */
+
+/* Styles the website footer */
+footer {
+    background-color: #355e2e; /* Sets the footer background to dark green */
+    color: #ffffff; /* Makes the footer text white */
+    padding: 25px 8%; /* Adds space inside the footer */
+    text-align: center; /* Centers the footer text */
+    margin-top: 0; /* Removes extra space above the footer */
+}
+
+/* Styles the footer paragraphs */
+footer p {
+    font-size: 14px; /* Sets the footer text size */
+    margin-bottom: 5px; /* Adds space between footer paragraphs */
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET
+   Applies when the screen is 768px or smaller.
+   ======================================== */
+
+@media (max-width: 768px) {
+
+    /* Stacks the header contents vertically */
+    .site-header {
+        flex-direction: column; /* Places logo above navigation */
+        align-items: flex-start; /* Aligns contents to the left */
+        gap: 15px; /* Adds space between logo and navigation */
+    }
+
+    /* Allows navigation links to wrap */
+    nav ul {
+        flex-wrap: wrap; /* Moves links to another line if needed */
+        gap: 20px; /* Reduces space between links */
+    }
+
+    /* Stacks the hero text and image */
+    .hero {
+        flex-direction: column; /* Places text above image */
+        text-align: center; /* Centers the hero content */
+    }
+
+    /* Makes the hero image fit smaller screens */
+    .hero-image img {
+        max-width: 100%; /* Prevents the image from overflowing */
+    }
+
+    /* Stacks the importance section */
+    .importance {
+        flex-direction: column; /* Places image above text */
+        text-align: center; /* Centers the section content */
+    }
+
+    /* Changes home category cards to two columns */
+    .category-list {
+        grid-template-columns: repeat(2, 1fr); /* Creates two columns */
+    }
+
+    /* Keeps information cards in two columns */
+    .waste-categories {
+        grid-template-columns: repeat(2, 1fr); /* Creates two columns */
+    }
+
+    /* Changes guide cards to one column */
+    .waste-cards {
+        grid-template-columns: 1fr; /* Creates one column */
+    }
+
+    /* Changes benefits to one column */
+    .benefits ul {
+        grid-template-columns: 1fr; /* Creates one column */
+    }
+
+    /* Removes image floating on smaller screens */
+    .guide-reminders img {
+        float: none; /* Stops the image from floating */
+        display: block; /* Makes the image a block element */
+        margin: 0 auto 20px; /* Centers the image */
+        max-width: 100%; /* Prevents image overflow */
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+   Applies when the screen is 480px or smaller.
+   ======================================== */
+
+@media (max-width: 480px) {
+
+    /* Reduces the header spacing */
+    .site-header {
+        padding: 15px 5%; /* Adjusts header spacing */
+    }
+
+    /* Reduces the website title size */
+    .logo h1 {
+        font-size: 24px; /* Makes the title smaller */
+    }
+
+    /* Reduces the tagline size */
+    .logo p {
+        font-size: 12px; /* Makes the tagline smaller */
+    }
+
+    /* Adjusts navigation spacing */
+    nav ul {
+        gap: 12px; /* Brings navigation links closer */
+    }
+
+    /* Reduces navigation text size */
+    nav a {
+        font-size: 14px; /* Makes links smaller */
+    }
+
+    /* Reduces hero section spacing */
+    .hero {
+        padding: 35px 5%; /* Reduces inside spacing */
+    }
+
+    /* Reduces hero heading size */
+    .hero-text h2 {
+        font-size: 28px; /* Makes the heading smaller */
+    }
+
+    /* Reduces section padding */
+    .importance,
+    .categories,
+    .information,
+    .what-is,
+    .waste-categories,
+    .benefits,
+    .guide-content,
+    .guide-reminders,
+    .guide-video {
+        padding: 30px 5%; /* Reduces spacing on mobile */
+    }
+
+    /* Changes home category cards to one column */
+    .category-list {
+        grid-template-columns: 1fr; /* Creates one column */
+    }
+
+    /* Changes information cards to one column */
+    .waste-categories {
+        grid-template-columns: 1fr; /* Creates one column */
+    }
+
+    /* Reduces section heading sizes */
+    .categories h2,
+    .information h2,
+    .guide h2,
+    .guide-video h2,
+    .benefits h2 {
+        font-size: 25px; /* Makes headings fit mobile screens */
+    }
+
+    /* Reduces guide card image height */
+    .waste-card img {
+        height: 180px; /* Makes images shorter on mobile */
+    }
+}
