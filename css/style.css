@@ -206,3 +206,114 @@ nav a {
     text-decoration: none; /* Removes the underline */
     border-radius: 6px; /* Rounds the link corners */
 }
+
+/* ========================================
+   INFORMATION PAGE
+   ======================================== */
+
+/* Styles the main information introduction */
+.information {
+    padding: 50px 8%; /* Adds space inside the section */
+    text-align: center; /* Centers the heading and paragraph */
+    background-color: #f5f3e8; /* Sets a soft beige background */
+}
+
+/* Styles the information page heading */
+.information h2 {
+    color: #355e2e; /* Sets the heading color to dark green */
+    font-size: 32px; /* Sets the heading size */
+    margin-bottom: 15px; /* Adds space below the heading */
+}
+
+/* Styles the information introduction paragraph */
+.information p {
+    font-size: 18px; /* Sets the paragraph text size */
+}
+
+/* Styles the What Is Waste Segregation section */
+.what-is {
+    padding: 40px 8%; /* Adds space inside the section */
+    background-color: #ffffff; /* Sets a white background */
+    text-align: center; /* Centers the section content */
+}
+
+/* Styles the What Is Waste Segregation heading */
+.what-is h3 {
+    color: #355e2e; /* Sets the heading color to green */
+    font-size: 26px; /* Sets the heading size */
+    margin-bottom: 15px; /* Adds space below the heading */
+}
+
+/* Styles the What Is Waste Segregation paragraph */
+.what-is p {
+    font-size: 17px; /* Sets the paragraph text size */
+    max-width: 850px; /* Limits the paragraph width */
+    margin: auto; /* Centers the paragraph */
+}
+
+/* ========================================
+   INFORMATION PAGE - WASTE CATEGORY CARDS
+   ======================================== */
+
+/* Arranges the four waste category cards */
+.waste-categories {
+    display: grid; /* Uses a grid layout */
+    grid-template-columns: repeat(2, 1fr); /* Creates two equal columns */
+    gap: 25px; /* Adds space between cards */
+    padding: 50px 8%; /* Adds space around the cards */
+    background-color: #f5f3e8; /* Sets a soft beige background */
+}
+
+/* Styles the category card images on the Information page */
+.waste-categories .category-card img {
+    width: 100%; /* Makes the image fit the card width */
+    height: 220px; /* Gives the images a consistent height */
+    object-fit: contain; /* Keeps the whole image visible */
+    display: block; /* Removes unwanted inline spacing */
+    margin: 0 auto 15px; /* Centers the image and adds bottom spacing */
+}
+
+/* Styles lists inside the category cards */
+.waste-categories .category-card ul {
+    padding-left: 25px; /* Adds space for list markers */
+    margin: 15px 0; /* Adds space above and below the list */
+    text-align: left; /* Aligns list text to the left */
+}
+
+/* Styles individual list items */
+.waste-categories .category-card li {
+    margin-bottom: 8px; /* Adds space between list items */
+    line-height: 1.6; /* Improves list readability */
+}
+
+/* ========================================
+   INFORMATION PAGE - BENEFITS
+   ======================================== */
+
+/* Styles the benefits section */
+.benefits {
+    padding: 50px 8%; /* Adds space inside the section */
+    background-color: #aaec74; /* Sets a light green background */
+}
+
+/* Styles the benefits heading */
+.benefits h2 {
+    color: #355e2e; /* Sets the heading color to dark green */
+    font-size: 30px; /* Sets the heading size */
+    text-align: center; /* Centers the heading */
+    margin-bottom: 25px; /* Adds space below the heading */
+}
+
+/* Styles the benefits list */
+.benefits ul {
+    display: grid; /* Uses a grid layout */
+    grid-template-columns: repeat(2, 1fr); /* Creates two equal columns */
+    gap: 15px 30px; /* Adds spacing between rows and columns */
+    padding-left: 25px; /* Adds space for list markers */
+}
+
+/* Styles each benefit list item */
+.benefits li {
+    font-size: 16px; /* Sets the list text size */
+    line-height: 1.6; /* Improves readability */
+}
